@@ -1,0 +1,7 @@
+discord
+random
+commands
+gen_pass
+os
+requests
+get_class
